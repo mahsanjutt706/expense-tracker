@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card h5 {
+    color: #555;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+.table {
+    vertical-align: middle;
+}
+
+.page-title {
+    font-weight: 700;
+    color: #222;
+}
+
+.summary-card {
+    transition: 0.2s ease-in-out;
+}
+
+.summary-card:hover {
+    transform: translateY(-4px);
+}
